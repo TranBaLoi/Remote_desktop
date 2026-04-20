@@ -1,0 +1,6 @@
+pyautogui
+pynput
+psutil
+mss
+Pillow
+keyboard

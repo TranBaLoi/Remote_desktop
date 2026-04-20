@@ -1,0 +1,16 @@
+PyQt5
+pynput            
+pyautogui        
+mss              
+Pillow        
+psutil
+cryptography
+socket
+threading
+base64
+time
+os
+sys
+datetime
+json
+keyboard
